@@ -1,3 +1,5 @@
+Please be aware that this document is work in progress and not done by any means. Please be aware that any implementation of this draft in fosite is subject to change and should not be used in a production environment.
+
 # API Key Credentials Grant
 
 API Keys are used to identify and authorize API calls, for quota checking or other logic. Google Maps for example requires An API Key in order to be able to display the data. An API Key is issued as an access token so it can be revoked using RFC 7009. An API Key is issued on behalf of an OAuth 2.0 Client and SHOULD have a subset of the Client's capabilities, that can be set using the scope parameter.
