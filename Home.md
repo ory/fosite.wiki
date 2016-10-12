@@ -1,1 +1,1 @@
-Welcome to the fosite wiki! There is not a lot to see here.
+Welcome to the fosite wiki! Please check out the navigation on the right for interesting stuff.
